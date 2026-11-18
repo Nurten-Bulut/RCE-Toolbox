@@ -2,6 +2,8 @@
 rem RCE Toolbox launcher for Windows. Double-click this file.
 setlocal
 cd /d "%~dp0"
+if not exist "requirements.txt" goto notextracted
+if not exist "app.py" goto notextracted
 if exist ".venv\Scripts\python.exe" goto start
 set "PYEXE="
 call :try python
@@ -27,6 +29,12 @@ if defined PYEXE exit /b 0
 %* -c "import sys; raise SystemExit(0 if sys.version_info >= (3, 10) else 1)" >nul 2>nul
 if not errorlevel 1 set PYEXE=%*
 exit /b 0
+:notextracted
+echo The other files of the toolbox were not found next to this file.
+echo If you opened this file inside the ZIP: close this window, right-click the
+echo ZIP file, choose "Extract All", and start run_windows.bat in the extracted folder.
+pause
+exit /b 1
 :nopython
 echo Python 3.10 or newer was not found on this computer.
 echo Install it from https://www.python.org/downloads/ and tick
