@@ -4,3 +4,10 @@ maxUploadSize = 2000
 gatherUsageStats = false
 [client]
 toolbarMode = "minimal"
+[theme]
+base = "light"
+primaryColor = "#1B4F72"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8"
+textColor = "#1C2733"
+font = "sans serif"

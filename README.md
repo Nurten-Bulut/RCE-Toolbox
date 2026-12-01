@@ -6,14 +6,16 @@ clustering, cluster representative, cluster scoring, elimination, classifier)
 is chosen in the interface. Presets fill in the settings of the RCE variants
 listed below.
 
-Version 0.1.0. Status: first version, under review by the author.
+Version 0.2.0.
 
 ## Start
 
 Requirement: Python 3.10 or newer (https://www.python.org/downloads/). On
 Windows, tick "Add python.exe to PATH" in the installer.
 
-1. On the GitHub page choose **Code > Download ZIP** and unpack the file.
+1. On the GitHub page choose **Code > Download ZIP** and unpack the file
+   (Windows: right-click the ZIP > **Extract All**). Do not start the launcher
+   from inside the ZIP.
 2. Start the launcher in the unpacked folder:
    - Windows: double-click `run_windows.bat`
    - macOS: double-click `run_mac.command` (first time: right-click > Open)
@@ -23,6 +25,15 @@ Windows, tick "Add python.exe to PATH" in the installer.
    The program runs on your computer; no data leave it.
 
 Manual start: `pip install -r requirements.txt`, then `streamlit run app.py`.
+
+## Interface
+
+The side panel lists the pages of the workflow: Home, Data, the eight steps,
+Run, Results and Help. It also holds the preset, a summary of the current
+method, the status of the dataset and the settings file (save, load, reset).
+Each step page explains the step and gives tips; the question mark next to a
+parameter explains that parameter. The Help page contains a quick start, the
+data format, a glossary of the results and troubleshooting.
 
 ## Data format
 
@@ -225,6 +236,6 @@ the example data.
 
 ## Files
 
-`app.py` interface · `rce_toolbox/params.py` parameters and presets ·
+`app.py` interface · `rce_toolbox/help_text.py` help texts · `rce_toolbox/params.py` parameters and presets ·
 `rce_toolbox/core.py` algorithms · `examples/` example data · `tests/` test ·
 `run_*` launchers · `requirements.txt` packages.
