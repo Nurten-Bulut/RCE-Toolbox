@@ -43,7 +43,7 @@ STEP_HELP = {
             "k-means depends on its random start; more restarts give more stable clusters and "
             "take longer. PAM in this toolbox is deterministic.",
             "With the elimination scheme 'Cluster schedule' the number of clusters comes from "
-            "the schedule and the rules for the number of clusters on this page are not used.",
+            "the schedule and the rules for the number of clusters on this tab are not used.",
         ]),
     "rep": dict(
         what="Summarizes each cluster as one feature for the scoring model.",
@@ -98,16 +98,18 @@ STEP_HELP = {
 }
 
 QUICK_START = [
-    ("Load a dataset", "Page 'Data': upload a table with one row per sample, one column per "
+    ("Load a dataset", "Stage 'Data': upload a table with one row per sample, one column per "
                        "gene and one column with the class label. Choose the label column and "
                        "the two classes."),
-    ("Choose a method", "Side panel: pick a preset (for example SVM-RCE-CW or Medoid-SVM-RCE). "
-                        "The preset fills in steps 3 to 7."),
-    ("Adjust the steps", "Pages 1 to 8: change any parameter. Each page explains the step and "
-                         "gives tips; the question mark next to a parameter explains it."),
-    ("Run", "Page 'Run': check the settings and start. For a first trial set the MCCV "
+    ("Choose a method", "Pick a preset in the left panel (for example SVM-RCE-CW or "
+                        "Medoid-SVM-RCE). The preset fills in clustering, representative, "
+                        "scoring, elimination and classifier."),
+    ("Adjust the steps", "Stages 'Preprocess', 'Clustering', 'Scoring' and 'Evaluation': change "
+                         "any parameter. Each tab has a box that explains the step and gives "
+                         "tips; the question mark next to a parameter explains it."),
+    ("Run", "Stage 'Run': check the settings and start. For a first trial set the MCCV "
             "iterations to 5 or 10."),
-    ("Read and save the results", "Page 'Results': performance by level, selected genes and "
+    ("Read and save the results", "Stage 'Results': performance by level, selected genes and "
                                   "stability. Download everything as one ZIP. The settings file "
                                   "in the ZIP reproduces the run."),
 ]
@@ -145,10 +147,10 @@ TROUBLESHOOTING = [
      "The launcher was started inside the ZIP file. Extract the ZIP first (Windows: right-click "
      "> Extract All) and start the launcher in the extracted folder."),
     ("The label column is not detected.",
-     "Choose it on the page 'Data'. The label column must contain exactly the class names; "
+     "Choose it in the stage 'Data'. The label column must contain exactly the class names; "
      "if it has more than two classes, choose the two to compare."),
     ("Genes are in rows in my file.",
-     "Tick 'Genes are in rows' on the page 'Data'. The first column is then used as gene names."),
+     "Tick 'Genes are in rows' in the stage 'Data'. The first column is then used as gene names."),
     ("The run is slow.",
      "Reduce the MCCV iterations for a trial, reduce the number of filtered genes, set "
      "'Parallel jobs' to -1, or avoid per-cluster cross-validation, which trains one model per "
@@ -157,6 +159,6 @@ TROUBLESHOOTING = [
      "The test set of that split contained one class only. Use a larger test fraction or "
      "k-fold cross-validation."),
     ("I want to repeat a run.",
-     "Load the settings.json file of the result ZIP in the side panel ('Load settings'), load "
+     "Load the settings.json file of the result ZIP on the page 'Session' ('Load settings'), load "
      "the same dataset and press Run. The same seed gives the same splits."),
 ]

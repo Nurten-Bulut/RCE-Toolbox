@@ -5,9 +5,9 @@ gatherUsageStats = false
 [client]
 toolbarMode = "minimal"
 [theme]
-base = "light"
-primaryColor = "#1B4F72"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F4F6F8"
-textColor = "#1C2733"
+base = "dark"
+primaryColor = "#6FA8DC"
+backgroundColor = "#1F2433"
+secondaryBackgroundColor = "#2F3850"
+textColor = "#E6EAF2"
 font = "sans serif"

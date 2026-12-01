@@ -277,8 +277,8 @@ PARAMS = [
       min=0.01, max=0.99, step=0.05, show=_is("eli.scheme", "single_step")),
     P("eli.prune_k", "Clusters during pruning", "select", "schedule",
       "'From the schedule': one pruning pass per schedule value. 'From the "
-      "rule in step 3': pruning is repeated until the gene set stops shrinking.",
-      options={"schedule": "From the schedule", "rule": "From the rule in step 3"},
+      "rule on the Clustering tab': pruning is repeated until the gene set stops shrinking.",
+      options={"schedule": "From the schedule", "rule": "From the rule on the Clustering tab"},
       show=_is("eli.scheme", "intra_prune")),
     P("eli.prune_top_r", "Genes kept per cluster", "int", 3,
       "Genes are ranked inside each cluster by the |weight| of a linear SVM "

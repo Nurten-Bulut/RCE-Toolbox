@@ -6,7 +6,7 @@ clustering, cluster representative, cluster scoring, elimination, classifier)
 is chosen in the interface. Presets fill in the settings of the RCE variants
 listed below.
 
-Version 0.2.0.
+Version 0.3.0.
 
 ## Start
 
@@ -28,12 +28,15 @@ Manual start: `pip install -r requirements.txt`, then `streamlit run app.py`.
 
 ## Interface
 
-The side panel lists the pages of the workflow: Home, Data, the eight steps,
-Run, Results and Help. It also holds the preset, a summary of the current
-method, the status of the dataset and the settings file (save, load, reset).
-Each step page explains the step and gives tips; the question mark next to a
-parameter explains that parameter. The Help page contains a quick start, the
-data format, a glossary of the results and troubleshooting.
+The top bar lists the stages of the workflow from left to right: 1 Data,
+2 Preprocess, 3 Clustering, 4 Scoring, 5 Evaluation, 6 Run, 7 Results, followed
+by Session and Help. Each stage has a left panel (description, preset, summary
+of the current method, status of the dataset) and a main area. In the settings
+stages the main area has one tab per step with the parameters, a box that
+explains the step and a box with tips; the question mark next to a parameter
+explains that parameter. The Session page saves, loads and resets the settings.
+The Help page contains a quick start, the data format, a glossary of the
+results and troubleshooting.
 
 ## Data format
 
